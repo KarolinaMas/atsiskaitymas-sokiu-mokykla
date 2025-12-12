@@ -27,34 +27,65 @@
                 <img class="hero__img" src="img/slide-3.jpg" alt="Dancers.">
             </picture>
         </section>
-        <section>
-            <h2>The way you move | Registration</h2>
-            <form>
-                <label>
-                    Firstname
-                    <input type="text" placeholder="Firstname">
-                </label>
-                <label>
-                    Lastname
-                    <input type="text" placeholder="Lastname">
-                </label>
-                <label for="ages">Age Groups</label>
-                    <select name="ages" id="ages" placeholder="-- Select --">
-                        <option>-- Select --</option>
-                        <option value="12-15 y.o">12-15 y.o</option>
-                        <option value="16-18 y.o">16-18 y.o</option>
-                        <option value="19-25 y.o">19-25 y.o</option>
-                    </select>
-                <label>
-                    The name of the dance performance
-                    <input type="text" placeholder="The name of the dance performance">
-                </label>
-                <label>
-                    URL to Music on YOUTUBE
-                    <input type="text" placeholder="URL">
-                </label>
-                <button type="submit">Register</button>
+        <section class="main-form-section">
+            <h2 class="main-form-section__header">The way you move | Registration</h2>
+            <form class="main-form">
+                <div class="main-form__container">
+                <label for="firstname">Firstname</label>
+                    <input class="main-form__input" id="firstname" type="text" placeholder="Firstname">
+                </div>
+                <div class="main-form__container">
+                    <label for="lastname">Lastname</label>
+                    <input class="main-form__input"  id="lastname" type="text" placeholder="Lastname">
+                </div>
+                <div class="main-form__container">
+                        <label for="ages">Age Groups</label>
+                        <select class="main-form__input" name="ages" id="ages" placeholder="-- Select --">
+                            <option>-- Select --</option>
+                            <option value="12-15 y.o">12-15 y.o</option>
+                            <option value="16-18 y.o">16-18 y.o</option>
+                            <option value="19-25 y.o">19-25 y.o</option>
+                        </select>
+                </div>
+                <div class="main-form__container">
+                    <label for="group-name">The name of the dance performance</label>
+                    <input class="main-form__input"  id="group-name" type="text" placeholder="The name of the dance performance">
+                    
+                </div>
+                <div class="main-form__container">
+                    <label for="url">URL to Music on YOUTUBE</label>
+                    <input class="main-form__input"  id="url" type="text" placeholder="URL">
+            </div>
+                <button class="main-form__button" type="submit">Register</button>
             </form>
+        </section>
+        <section class="publications-section">
+            <h2 class="publications-section__header">Recent Publications</h2>
+            <div>
+            <article class="article">
+                <h3 class="article__header">How to Join</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, sequi!</p>
+                <a href="#" class="article__link">more</a>
+            </article>
+            <article class="article">
+                <h3 class="article__header">Our Styles</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, sequi!</p>
+                <a href="#" class="article__link">more</a>
+            </article>
+            <article class="article">
+                <h3 class="article__header">Schedule</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, sequi!</p>
+                <a href="#" class="article__link">more</a>
+            </article>
+            <article class="article">
+                <h3 class="article__header">Flexibility & Strength</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, sequi!</p>
+                <a href="#" class="article__link">more</a>
+            </article>
+            </div>
+            <div>
+                <img class="publications__image" src="img/page1_img2.jpg" alt="Dancing girl.">
+            </div>
         </section>
     </main>
     <footer class="container"></footer>
