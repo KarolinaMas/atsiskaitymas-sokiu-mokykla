@@ -32,15 +32,15 @@
             <form class="main-form">
                 <div class="main-form__container">
                 <label for="firstname">Firstname</label>
-                    <input class="main-form__input" id="firstname" type="text" placeholder="Firstname">
+                    <input class="main-form__input" id="firstname" type="text" placeholder="Firstname" required>
                 </div>
                 <div class="main-form__container">
                     <label for="lastname">Lastname</label>
-                    <input class="main-form__input"  id="lastname" type="text" placeholder="Lastname">
+                    <input class="main-form__input"  id="lastname" type="text" placeholder="Lastname" required>
                 </div>
                 <div class="main-form__container">
                         <label for="ages">Age Groups</label>
-                        <select class="main-form__input" name="ages" id="ages" placeholder="-- Select --">
+                        <select class="main-form__input" name="ages" id="ages" placeholder="-- Select --" required>
                             <option>-- Select --</option>
                             <option value="12-15 y.o">12-15 y.o</option>
                             <option value="16-18 y.o">16-18 y.o</option>
@@ -49,12 +49,12 @@
                 </div>
                 <div class="main-form__container">
                     <label for="group-name">The name of the dance performance</label>
-                    <input class="main-form__input"  id="group-name" type="text" placeholder="The name of the dance performance">
+                    <input class="main-form__input"  id="group-name" type="text" placeholder="The name of the dance performance" required>
                     
                 </div>
                 <div class="main-form__container">
                     <label for="url">URL to Music on YOUTUBE</label>
-                    <input class="main-form__input"  id="url" type="text" placeholder="URL">
+                    <input class="main-form__input"  id="url" type="text" placeholder="URL" required>
             </div>
                 <button class="main-form__button" type="submit">Register</button>
             </form>
@@ -88,6 +88,14 @@
             </div>
         </section>
     </main>
-    <footer class="container"></footer>
+    <footer class="footer container">
+        <div class="footer__links">
+            <img src="img/icons8-facebook-50.png" alt="facebook icon.">
+            <span>@danceshool.org</span>
+        </div>
+
+        <p>Karolina Maščinskaitė JP-T-C</p>
+        <p>2025 - 2026</p>
+    </footer>
 </body>
 </html>
