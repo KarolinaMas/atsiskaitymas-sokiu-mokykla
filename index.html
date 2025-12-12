@@ -7,6 +7,56 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <header class="header container">
+        <div class="header__logo">move</div>
+        <p class="header__name">Karolina Maščinskaitė JP-T-C</p>
+        <form class="header__form"><label for="search-input">Dance Performance</label><input type="text" id="search-input" placeholder=" Search by Performance Name" class="header__input"></form>
+    </header>
+    <main class="container">
+        <nav class="nav">
+            <ul class="nav__list">
+                <li><a class="nav__link" href="#">Home</a></li>
+                <li><a class="nav__link" href="#">About</a></li>
+                <li><a class="nav__link" href="#">Classes</a></li>
+                <li><a class="nav__link" href="#">Staf</a></li>
+            </ul>
+        </nav>
+        <section class="hero">
+            <picture>
+                <source media="(min-width: 640px)" srcset="img/slide-2.jpg">
+                <img class="hero__img" src="img/slide-3.jpg" alt="Dancers.">
+            </picture>
+        </section>
+        <section>
+            <h2>The way you move | Registration</h2>
+            <form>
+                <label>
+                    Firstname
+                    <input type="text" placeholder="Firstname">
+                </label>
+                <label>
+                    Lastname
+                    <input type="text" placeholder="Lastname">
+                </label>
+                <label for="ages">Age Groups</label>
+                    <select name="ages" id="ages" placeholder="-- Select --">
+                        <option>-- Select --</option>
+                        <option value="12-15 y.o">12-15 y.o</option>
+                        <option value="16-18 y.o">16-18 y.o</option>
+                        <option value="19-25 y.o">19-25 y.o</option>
+                    </select>
+                <label>
+                    The name of the dance performance
+                    <input type="text" placeholder="The name of the dance performance">
+                </label>
+                <label>
+                    URL to Music on YOUTUBE
+                    <input type="text" placeholder="URL">
+                </label>
+                <button type="submit">Register</button>
+            </form>
+        </section>
+    </main>
+    <footer class="container"></footer>
 </body>
 </html>

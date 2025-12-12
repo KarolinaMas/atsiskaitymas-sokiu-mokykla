@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --main-purple: #b58fbf;
+    --light-gray: #ededed;
+    --standart-gray: #666666;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FBFCFF;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.header__logo, .nav__link {
+    color: var(--main-purple);
+    font-family: "Noto Serif", serif;
+}
+
+
+.header__logo {
+    text-transform: uppercase;
+    font-size: 4rem;
+    letter-spacing: 10px;
+}
+
+.header__name {
+    color: var(--standart-gray);
+    font-size: 1.2rem;
+}
+
+.header__form {
+    margin: 4rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.header__input {
+    border: 1px solid var(--light-gray);
+    padding: .7rem;
+    border-radius: 4px;
+}
+
+.nav__list {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+.nav__link {
+    text-decoration: none;
+}
+
+.nav__link:hover {
+    color: #666666;
+}
+
+.hero__img {
+    max-width: 100%;
+    height: auto;
+}
+
